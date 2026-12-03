@@ -1,0 +1,29 @@
+
+/**
+ *
+ * Estilos para importar las fuentes
+ *
+ */
+
+ @font-face {
+    font-family: 'inter';
+    src: url(../../fonts/static/Inter-Regular.ttf) format(truetype);
+    font-style: normal;
+    font-weight: normal;
+ }
+
+ @font-face {
+    font-family: 'inter';
+    src: url(../../fonts/static/Inter-Bold.ttf) format(truetype);
+    font-style: normal;
+    font-weight: 700;
+ }
+
+ @font-face {
+    font-family: 'inter';
+    src: url(../../fonts/static/Inter-ExtraBold.ttf) format(truetype);
+    font-style: normal;
+    font-weight: 800;
+ }
+
+ 
